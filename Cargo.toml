@@ -1,0 +1,10 @@
+[package]
+name = "rustcomp"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+lz4_flex = "0.11.5"
+miniz_oxide = "0.8.9"
+zeekstd = "0.6.1"
+zstd = { version="0.13.3", features=["zstdmt"] }
